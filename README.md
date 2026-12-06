@@ -1,2 +1,13 @@
-# Separation-Anxiety-Puppy-Web-Page
-Separation Anxiety Puppy Web Page with stramlit
+# 강아지 분리불안 탐지 AIoT
+
+주소 : https://anxietypuppy.streamlit.app/
+
+설명
+- 1인가구가 늘어나면서 반려견 입양 증가, 동시에 집에 혼자 있는 반려견도 증가
+- YOLO를 활용한 실시간 객체 탐지(분리불안 행동 탐지)
+- 라즈베리 파이를 이용한 실시간 감시 및 알람
+- 아두이노를 이용한 분리불안 행동 완화 보조
+- 챗봇을 활용한 본인 강아지 맞춤형 상담.
+  
+- 현재는 라즈베리 파이(실시간 탐지), LLM 챗봇(GPT API) 연결 안됨
+
